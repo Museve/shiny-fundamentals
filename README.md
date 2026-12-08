@@ -1,4 +1,5 @@
 # Shiny Fundamentals: A Practical R Shiny Learning Repository
+![Shiny Fundamentals](shiny_funda.jpg)
 
 ## 1. Project Overview
 
