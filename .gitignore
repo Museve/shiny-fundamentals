@@ -1,0 +1,6 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+# Exclude local clinical trial datasets
+Day2_Shiny/*.csv
